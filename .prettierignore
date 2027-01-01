@@ -1,0 +1,7 @@
+# Vendored by scripts/sync-skills.py
+.agents/
+.claude/skills/
+skills-lock.json
+
+# Imported from upstream templates
+docs/agents/

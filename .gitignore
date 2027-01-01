@@ -143,4 +143,7 @@ docs/.vuepress/dist/
 *.rar
 
 # Custom
-.claude/
+.claude/**/*.local.json
+
+# Python bytecode
+__pycache__/

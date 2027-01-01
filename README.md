@@ -44,7 +44,7 @@ prism-lang-fsh/
 │   ├── ISSUE_TEMPLATE/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── CONTRIBUTING.md              # Contribution guidelines
-├── CLAUDE.md                    # Claude Code assistant guide
+├── AGENTS.md                    # Instructions for AI agents
 ├── LICENSE                      # MIT License
 ├── package.json
 ├── .gitignore
