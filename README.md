@@ -236,7 +236,7 @@ Found a bug or have a feature request? Please check [existing issues](https://gi
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+MIT — see [LICENSE](LICENSE). Developed by David Ouagne.
 
 ## 🙏 Acknowledgments
 
